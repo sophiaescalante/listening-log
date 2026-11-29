@@ -4021,6 +4021,48 @@
    1
   ]
  ],
+ "Candela": [
+  [
+   "latin",
+   100
+  ],
+  [
+   "funk",
+   25
+  ],
+  [
+   "indie pop",
+   16
+  ],
+  [
+   "pop",
+   16
+  ],
+  [
+   "female fronted",
+   8
+  ],
+  [
+   "sweden",
+   8
+  ],
+  [
+   "female fronted rock",
+   8
+  ],
+  [
+   "salsa",
+   3
+  ],
+  [
+   "dancehall",
+   3
+  ],
+  [
+   "swedish pop",
+   3
+  ]
+ ],
  "Capital Cities": [
   [
    "electronic",
@@ -9726,6 +9768,36 @@
    66
   ]
  ],
+ "GRLS": [
+  [
+   "puerto rico",
+   100
+  ],
+  [
+   "girl power",
+   100
+  ],
+  [
+   "pussycat dolls",
+   66
+  ],
+  [
+   "pcd",
+   66
+  ],
+  [
+   "robin antin",
+   33
+  ],
+  [
+   "grl",
+   33
+  ],
+  [
+   "grls",
+   33
+  ]
+ ],
  "Galantis": [
   [
    "house",
@@ -10571,6 +10643,32 @@
   ]
  ],
  "Guala": [],
+ "Guaynaa": [
+  [
+   "latin rap",
+   100
+  ],
+  [
+   "latin",
+   25
+  ],
+  [
+   "reggaeton",
+   16
+  ],
+  [
+   "puerto rico",
+   16
+  ],
+  [
+   "el pna mamarre",
+   8
+  ],
+  [
+   "el guaynabichy",
+   8
+  ]
+ ],
  "HARDSTYLE CVNT": [
   [
    "hardstyle",
@@ -19788,6 +19886,48 @@
    1
   ]
  ],
+ "Ralphie Choo": [
+  [
+   "lo-fi",
+   100
+  ],
+  [
+   "indie",
+   16
+  ],
+  [
+   "spanish",
+   11
+  ],
+  [
+   "latin",
+   3
+  ],
+  [
+   "homemade",
+   1
+  ],
+  [
+   "electronic",
+   1
+  ],
+  [
+   "experimental",
+   1
+  ],
+  [
+   "father",
+   1
+  ],
+  [
+   "trap latino",
+   1
+  ],
+  [
+   "spanish or latin artists",
+   1
+  ]
+ ],
  "Rambo.": [],
  "Randy Nota Loca": [
   [
@@ -20582,6 +20722,7 @@
    1
   ]
  ],
+ "SANA SANA MÚSICA": [],
  "SHIP WREK": [
   [
    "dance",
