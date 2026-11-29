@@ -5864,6 +5864,48 @@
    1
   ]
  ],
+ "Daft Punk": [
+  [
+   "electronic",
+   100
+  ],
+  [
+   "house",
+   63
+  ],
+  [
+   "dance",
+   36
+  ],
+  [
+   "techno",
+   26
+  ],
+  [
+   "electronica",
+   11
+  ],
+  [
+   "french",
+   6
+  ],
+  [
+   "electro",
+   2
+  ],
+  [
+   "french house",
+   1
+  ],
+  [
+   "daft punk",
+   1
+  ],
+  [
+   "disco",
+   1
+  ]
+ ],
  "Dalex": [
   [
    "reggaeton",
@@ -8499,6 +8541,48 @@
   ],
   [
    "dance",
+   1
+  ]
+ ],
+ "Excision": [
+  [
+   "dubstep",
+   100
+  ],
+  [
+   "darkstep",
+   29
+  ],
+  [
+   "electronic",
+   19
+  ],
+  [
+   "grime",
+   17
+  ],
+  [
+   "dark",
+   4
+  ],
+  [
+   "filthstep",
+   2
+  ],
+  [
+   "brostep",
+   2
+  ],
+  [
+   "canadian",
+   1
+  ],
+  [
+   "bass",
+   1
+  ],
+  [
+   "death metal",
    1
   ]
  ],
@@ -11552,6 +11636,32 @@
   [
    "house",
    16
+  ]
+ ],
+ "Jaenga": [
+  [
+   "hip-hop",
+   100
+  ],
+  [
+   "house",
+   100
+  ],
+  [
+   "bass",
+   66
+  ],
+  [
+   "usa",
+   66
+  ],
+  [
+   "dnb",
+   33
+  ],
+  [
+   "brostep",
+   33
   ]
  ],
  "Jakob": [
@@ -17061,6 +17171,40 @@
   [
    "house",
    100
+  ]
+ ],
+ "Monxx": [
+  [
+   "dubstep",
+   100
+  ],
+  [
+   "riddim",
+   44
+  ],
+  [
+   "electronic",
+   7
+  ],
+  [
+   "good",
+   7
+  ],
+  [
+   "wonky",
+   4
+  ],
+  [
+   "wonk",
+   4
+  ],
+  [
+   "artists",
+   4
+  ],
+  [
+   "brostep",
+   1
   ]
  ],
  "Mora": [
@@ -25343,6 +25487,48 @@
   ],
   [
    "american",
+   1
+  ]
+ ],
+ "Warlord": [
+  [
+   "heavy metal",
+   100
+  ],
+  [
+   "power metal",
+   55
+  ],
+  [
+   "epic metal",
+   28
+  ],
+  [
+   "metal",
+   12
+  ],
+  [
+   "rac",
+   5
+  ],
+  [
+   "american",
+   3
+  ],
+  [
+   "epic heavy metal",
+   2
+  ],
+  [
+   "us power metal",
+   1
+  ],
+  [
+   "hard rock",
+   1
+  ],
+  [
+   "psychedelic rock",
    1
   ]
  ],
