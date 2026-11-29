@@ -5444,6 +5444,48 @@
    2
   ]
  ],
+ "DJ Antoine": [
+  [
+   "house",
+   100
+  ],
+  [
+   "dance",
+   72
+  ],
+  [
+   "electronic",
+   44
+  ],
+  [
+   "club",
+   34
+  ],
+  [
+   "trance",
+   13
+  ],
+  [
+   "electro house",
+   4
+  ],
+  [
+   "electro",
+   2
+  ],
+  [
+   "swiss",
+   1
+  ],
+  [
+   "techno",
+   1
+  ],
+  [
+   "dj antoine",
+   1
+  ]
+ ],
  "DJ Fresh": [
   [
    "drum and bass",
@@ -18010,6 +18052,48 @@
    1
   ]
  ],
+ "Oliver Tree": [
+  [
+   "electronic",
+   100
+  ],
+  [
+   "hip-hop",
+   63
+  ],
+  [
+   "indie pop",
+   38
+  ],
+  [
+   "pop",
+   35
+  ],
+  [
+   "electropop",
+   14
+  ],
+  [
+   "indie",
+   11
+  ],
+  [
+   "pop rock",
+   9
+  ],
+  [
+   "alternative",
+   2
+  ],
+  [
+   "hip hop",
+   1
+  ],
+  [
+   "american",
+   1
+  ]
+ ],
  "Olivia Rodrigo": [
   [
    "pop",
@@ -23707,6 +23791,48 @@
   ],
   [
    "thrash metal",
+   1
+  ]
+ ],
+ "The Rolling Stones": [
+  [
+   "classic rock",
+   100
+  ],
+  [
+   "rock",
+   82
+  ],
+  [
+   "british",
+   35
+  ],
+  [
+   "60s",
+   33
+  ],
+  [
+   "blues",
+   13
+  ],
+  [
+   "blues rock",
+   5
+  ],
+  [
+   "70s",
+   3
+  ],
+  [
+   "rock and roll",
+   1
+  ],
+  [
+   "hard rock",
+   1
+  ],
+  [
+   "british invasion",
    1
   ]
  ],
