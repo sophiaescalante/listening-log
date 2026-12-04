@@ -484,6 +484,7 @@
   /* ---------- song cards ---------- */
   function artUrl(track, artist) {
     var f = artMap[(artist + "|" + track).toLowerCase()];
+    if (f && /^https:\/\/i\.scdn\.co\/image\/[A-Za-z0-9]+$/.test(f)) return f; // Spotify cover
     return f && /^[0-9a-f]{32}\.[a-z0-9]+$/i.test(f) ? ART_BASE + f : "";
   }
   function artBox(url, label, cls) {
