@@ -6201,7 +6201,12 @@
    1
   ]
  ],
- "Danny Ray": [],
+ "Danny Ray": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Dansyn": [],
  "Darius": [
   [
@@ -17768,7 +17773,20 @@
    1
   ]
  ],
- "Mr. Bill": [],
+ "Mr. Bill": [
+  [
+   "idm",
+   100
+  ],
+  [
+   "electronica",
+   100
+  ],
+  [
+   "glitch hop",
+   100
+  ]
+ ],
  "Mt. Joy": [
   [
    "folk",
@@ -28073,6 +28091,12 @@
   [
    "uk",
    7
+  ]
+ ],
+ "jigitz": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "me n ü": [],
