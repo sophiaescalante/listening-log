@@ -68,9 +68,17 @@ def fetch_raw(name):
         timeout=10,
     )
     time.sleep(0.25)  # stay polite with Last.fm's rate limits
-    data = r.json()
+    try:
+        data = r.json()
+    except ValueError:
+        return None
     if "error" in data:
-        return []
+        # 6 = artist not found: a real "no tags". Anything else (bad key, Pro
+        # required, outage) is temporary, so don't remember it as empty.
+        if data.get("error") == 6:
+            return []
+        print(f"Last.fm tag lookup failed for {name!r}: {data.get('message')}")
+        return None
     tags = data.get("toptags", {}).get("tag", [])
     return [[t["name"].lower(), int(t["count"])] for t in tags]
 
@@ -82,8 +90,10 @@ def get_raw_tags(artist):
 
     raw = fetch_raw(artist)
     plain = strip_accents(artist)
-    if not raw and plain != artist:
+    if not raw and raw is not None and plain != artist:
         raw = fetch_raw(plain)
+    if raw is None:
+        return []  # lookup failed this time; try again next run instead of caching
 
     # Cache misses too, so we never re-query artists with no tags
     cache[artist] = raw

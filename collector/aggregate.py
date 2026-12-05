@@ -111,12 +111,37 @@ def write_if_changed(path, text):
     return True
 
 
+def load_existing(month):
+    path = f"{OUT_DIR}/{month}.json"
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, ValueError):
+        return {"hours": {}, "art": {}, "sp": {}}
+
+
+def existing_months():
+    try:
+        return sorted(n[:-5] for n in os.listdir(OUT_DIR) if len(n) == 12 and n.endswith(".json"))
+    except FileNotFoundError:
+        return []
+
+
 def main():
     conn = sqlite3.connect(DB_PATH)
     plays = load_plays(conn)
     conn.close()
+    if not plays:
+        print("No plays in the cache yet; leaving the data files alone.")
+        return
 
     hours, art = build_hours(plays)
+
+    # Spotify only remembers the last 50 plays, so the cache may not reach back
+    # very far (or may have gaps if GitHub dropped it). So every hour already in
+    # the committed files is kept, and an hour is only replaced when the cache
+    # has at least as many plays for it (a rebuilt hour is never a downgrade).
+    first_hour = plays[0]["hour"]
 
     # Spotify track IDs for the preview player, most-played tracks first.
     # Tracks we couldn't match just get no player.
@@ -129,23 +154,31 @@ def main():
     for key, rec in hours.items():
         by_month[key[:7]][key] = rec
 
-    months = sorted(by_month)
     changed = 0
-    for month in months:
-        month_art, month_sp = {}, {}
-        for rec in by_month[month].values():
+    for month in sorted(by_month):
+        old = load_existing(month)
+        merged = dict(old.get("hours", {}))
+        for h, r in by_month[month].items():
+            if h not in merged or r["n"] >= merged[h].get("n", 0):
+                merged[h] = r
+        merged = dict(sorted(merged.items()))
+
+        month_art = dict(old.get("art", {}))
+        month_sp = dict(old.get("sp", {}))
+        for rec in merged.values():
             for t in rec["t"]:
                 k = art_key(t[0], t[1])
                 if k in art:
                     month_art[k] = art[k]
                 if ids.get(k):
                     month_sp[k] = ids[k]
-        payload = {"month": month, "hours": by_month[month],
+        payload = {"month": month, "hours": merged,
                    "art": dict(sorted(month_art.items())),
                    "sp": dict(sorted(month_sp.items()))}
         if write_if_changed(f"{OUT_DIR}/{month}.json", dump(payload)):
             changed += 1
 
+    months = sorted(set(existing_months()) | set(by_month))
     index_path = f"{OUT_DIR}/index.json"
     previous = None
     if os.path.exists(index_path):
@@ -161,9 +194,9 @@ def main():
             "generated_at": datetime.now(timezone.utc).isoformat(),
         }))
 
-    status = "Wrote" if changed or previous != months else "No changes to"
-    print(f"{status} {len(months)} month file(s): {len(plays)} plays "
-          f"in {len(hours)} active hours ({OUT_DIR}/)")
+    status = "Updated" if changed or previous != months else "No changes to"
+    print(f"{status} data: {len(plays)} cached plays since {first_hour}, "
+          f"{len(months)} month file(s) in {OUT_DIR}/")
 
 
 if __name__ == "__main__":

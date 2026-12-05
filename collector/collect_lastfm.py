@@ -65,7 +65,8 @@ def main():
                 continue  # still playing, no timestamp yet
             fetched += 1
             cur = conn.execute(
-                "INSERT OR IGNORE INTO scrobbles VALUES (?, ?, ?, ?, ?)",
+                "INSERT OR IGNORE INTO scrobbles (uts, artist, artist_mbid, track, album) "
+                "VALUES (?, ?, ?, ?, ?)",
                 (int(t["date"]["uts"]), t["artist"]["#text"],
                  t["artist"].get("mbid", ""), t["name"],
                  t.get("album", {}).get("#text", "")),
