@@ -80,12 +80,58 @@ def fetch_raw(name):
     if "error" in data:
         # 6 = artist not found: a real "no tags". Anything else (bad key, Pro
         # required, outage) is temporary, so don't remember it as empty.
-        if data.get("error") == 6:
+        # 33 = "Pro Required": Last.fm won't answer without a paid plan, so treat
+        # it as "no tags" (the other sources still get asked).
+        if data.get("error") in (6, 33):
             return []
         print(f"Last.fm tag lookup failed for {name!r}: {data.get('message')}")
         return None
     tags = data.get("toptags", {}).get("tag", [])
     return [[t["name"].lower(), int(t["count"])] for t in tags]
+
+
+MB_URL = "https://musicbrainz.org/ws/2/artist/"
+MB_HEADERS = {"User-Agent": "listening-log/1.0 (https://github.com/sophiaescalante/listening-log)"}
+MB_MAX_PER_RUN = 60   # MusicBrainz allows ~1 request/second; the rest wait for the next run
+_mb_used = 0
+
+
+def norm_name(text):
+    return "".join(c for c in strip_accents(text or "").lower() if c.isalnum())
+
+
+def musicbrainz_tags(artist):
+    """Community genre tags from MusicBrainz (free, no key). Same shape as Last.fm:
+    [[tag, score 0-100], ...]; [] = artist found but untagged / not found; None = couldn't ask."""
+    global _mb_used
+    if _mb_used >= MB_MAX_PER_RUN:
+        return None
+    _mb_used += 1
+    safe = artist.replace('"', " ")
+    try:
+        r = requests.get(MB_URL, params={"query": f'artist:"{safe}"', "fmt": "json", "limit": 5},
+                         headers=MB_HEADERS, timeout=15)
+        time.sleep(1.1)
+        if r.status_code != 200:
+            print(f"MusicBrainz lookup failed for {artist!r}: HTTP {r.status_code}")
+            return None
+        found = r.json().get("artists", [])
+    except (requests.RequestException, ValueError) as e:
+        print(f"MusicBrainz lookup failed for {artist!r}: {e}")
+        return None
+    want = norm_name(artist)
+    for a in found:
+        if a.get("score", 0) < 90 or norm_name(a.get("name")) != want:
+            continue
+        tags = [t for t in a.get("tags", []) if t.get("count", 0) > 0]
+        if not tags:
+            continue  # maybe a same-name artist further down has tags
+        top = max(t["count"] for t in tags)
+        tags.sort(key=lambda t: -t["count"])
+        # scale to 0-100 like Last.fm, with a floor so a lone tag still counts
+        return [[t["name"].lower(), max(MIN_TAG_COUNT, round(100 * t["count"] / top))]
+                for t in tags[:8]]
+    return []
 
 
 _spotify = None
@@ -104,7 +150,7 @@ def spotify_tags(artist):
     except (FileNotFoundError, ValueError):
         artist_id = None
     if not artist_id or not (os.getenv("SPOTIPY_CLIENT_ID") and os.getenv("SPOTIPY_CLIENT_SECRET")):
-        return None
+        return []  # nothing Spotify can tell us (and its genres are mostly retired anyway)
     try:
         if _spotify is None:
             import spotipy
@@ -119,45 +165,45 @@ def spotify_tags(artist):
     return [[g.lower(), 100] for g in info.get("genres", [])]
 
 
-# Saved instead of [] once Spotify has also been asked and had no genres, so we
-# don't ask again every run. Score 0 means split_tags ignores it.
-CHECKED_SPOTIFY = ["(no genres on spotify)", 0]
+# Saved instead of [] once every source has been asked and none had genres,
+# so they aren't re-asked every run. Score 0 means split_tags ignores it.
+NO_GENRES = ["(no genres found)", 0]
+RETRY_MARKERS = ([], [["(no genres on spotify)", 0]])  # older "nothing" entries: ask again once
 
 
-def with_spotify(artist, raw):
+def with_fallbacks(artist, raw):
     """raw is Last.fm's answer: tags, [] (none), or None (couldn't ask).
 
-    Returns (tags, save_it). Tries Spotify whenever Last.fm had nothing.
+    Returns (tags, save_it). When Last.fm has nothing, tries MusicBrainz, then Spotify.
     """
     if raw:
         return raw, True
-    sp = spotify_tags(artist)
-    if sp:
-        return sp, True
-    if sp == []:
-        return [CHECKED_SPOTIFY], True   # both sources checked: no genres
-    # Spotify couldn't be asked (no ID yet / no creds / error)
-    return [], raw is not None           # keep Last.fm's real "none"; retry failures
+    answers = [raw]
+    for source in (musicbrainz_tags, spotify_tags):
+        got = source(artist)
+        if got:
+            return got, True
+        answers.append(got)
+    if all(x == [] for x in answers):
+        return [NO_GENRES], True       # every source answered: no genres
+    return [], False                   # something couldn't be asked: retry next run
 
 
 def get_raw_tags(artist):
     cache = load_cache()
-    if artist in cache:
-        cached = cache[artist]
-        if cached:                       # real tags, or already checked on Spotify
-            return cached
-        tags, save = with_spotify(artist, None)  # old empty entry: give Spotify a try
-        if tags and save:
-            cache[artist] = tags
-            save_cache()
-        return tags
+    cached = cache.get(artist)
+    if cached is not None and cached not in RETRY_MARKERS:
+        return cached                  # real tags, or every source already checked
 
-    raw = fetch_raw(artist)
-    plain = strip_accents(artist)
-    if not raw and raw is not None and plain != artist:
-        raw = fetch_raw(plain)
+    if cached is None:
+        raw = fetch_raw(artist)
+        plain = strip_accents(artist)
+        if not raw and raw is not None and plain != artist:
+            raw = fetch_raw(plain)
+    else:
+        raw = []                       # Last.fm already said nothing before
 
-    tags, save = with_spotify(artist, raw)
+    tags, save = with_fallbacks(artist, raw)
     if save:
         cache[artist] = tags
         save_cache()
