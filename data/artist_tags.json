@@ -1923,7 +1923,24 @@
    1
   ]
  ],
- "BETWEEN FRIENDS": [],
+ "BETWEEN FRIENDS": [
+  [
+   "bedroom pop",
+   100
+  ],
+  [
+   "alternative pop",
+   100
+  ],
+  [
+   "electronic",
+   100
+  ],
+  [
+   "indie pop",
+   100
+  ]
+ ],
  "BLOND:ISH": [
   [
    "house",
@@ -2609,7 +2626,12 @@
    1
   ]
  ],
- "Benny Bellson": [],
+ "Benny Bellson": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Benny Benassi": [
   [
    "electronic",
@@ -9105,7 +9127,40 @@
    1
   ]
  ],
- "Fitz and The Tantrums": [],
+ "Fitz and The Tantrums": [
+  [
+   "indie pop",
+   100
+  ],
+  [
+   "pop",
+   80
+  ],
+  [
+   "soul",
+   40
+  ],
+  [
+   "pop rock",
+   40
+  ],
+  [
+   "blue-eyed soul",
+   40
+  ],
+  [
+   "electronic",
+   20
+  ],
+  [
+   "funk",
+   20
+  ],
+  [
+   "synth-pop",
+   20
+  ]
+ ],
  "Fitz and the Tantrums": [
   [
    "soul",
@@ -9886,7 +9941,28 @@
    33
   ]
  ],
- "GRiZ": [],
+ "GRiZ": [
+  [
+   "funk",
+   100
+  ],
+  [
+   "electronic",
+   100
+  ],
+  [
+   "trip hop",
+   50
+  ],
+  [
+   "electro-soul",
+   50
+  ],
+  [
+   "future-funk",
+   50
+  ]
+ ],
  "Galantis": [
   [
    "house",
@@ -9971,7 +10047,16 @@
    2
   ]
  ],
- "Ganja White Night": [],
+ "Ganja White Night": [
+  [
+   "dubstep",
+   100
+  ],
+  [
+   "electronic",
+   33
+  ]
+ ],
  "Gee Tee": [
   [
    "egg punk",
@@ -10825,7 +10910,16 @@
    66
   ]
  ],
- "HOL!": [],
+ "HOL!": [
+  [
+   "electronic",
+   100
+  ],
+  [
+   "dubstep",
+   100
+  ]
+ ],
  "HUNT.": [],
  "HURTBOX": [],
  "Hailee Steinfeld": [
@@ -11375,7 +11469,40 @@
    1
   ]
  ],
- "ILLENIUM": [],
+ "ILLENIUM": [
+  [
+   "melodic dubstep",
+   100
+  ],
+  [
+   "dubstep",
+   75
+  ],
+  [
+   "trap edm",
+   75
+  ],
+  [
+   "electronic",
+   50
+  ],
+  [
+   "edm",
+   50
+  ],
+  [
+   "future bass",
+   50
+  ],
+  [
+   "trance",
+   25
+  ],
+  [
+   "pop",
+   25
+  ]
+ ],
  "INOHA": [
   [
    "san antonio",
@@ -13953,7 +14080,40 @@
    1
   ]
  ],
- "Kill The Noise": [],
+ "Kill The Noise": [
+  [
+   "dubstep",
+   100
+  ],
+  [
+   "electro house",
+   100
+  ],
+  [
+   "drumstep",
+   100
+  ],
+  [
+   "brostep",
+   75
+  ],
+  [
+   "drum and bass",
+   50
+  ],
+  [
+   "complextro",
+   50
+  ],
+  [
+   "electronic dance music",
+   25
+  ],
+  [
+   "trap [edm]",
+   25
+  ]
+ ],
  "Kill the Noise": [
   [
    "dubstep",
@@ -19695,7 +19855,36 @@
    1
   ]
  ],
- "Portraits Of Tracy": [],
+ "Portraits Of Tracy": [
+  [
+   "rock",
+   100
+  ],
+  [
+   "hip hop",
+   100
+  ],
+  [
+   "alternative",
+   100
+  ],
+  [
+   "synth-pop",
+   100
+  ],
+  [
+   "indie pop",
+   100
+  ],
+  [
+   "alternative hip hop",
+   100
+  ],
+  [
+   "r&b and neo-soul",
+   100
+  ]
+ ],
  "Post Malone": [
   [
    "hip-hop",
@@ -20064,7 +20253,12 @@
    3
   ]
  ],
- "RYLAND": [],
+ "RYLAND": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Rachel Chinouriri": [
   [
    "my top songs",
@@ -25655,7 +25849,12 @@
    66
   ]
  ],
- "Twisted N' Luv": [],
+ "Twisted N' Luv": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Two Feet": [
   [
    "indie",
@@ -26018,7 +26217,32 @@
    1
   ]
  ],
- "Virtual Riot": [],
+ "Virtual Riot": [
+  [
+   "dubstep",
+   100
+  ],
+  [
+   "electronic",
+   40
+  ],
+  [
+   "drum and bass",
+   40
+  ],
+  [
+   "electro house",
+   20
+  ],
+  [
+   "complextro",
+   20
+  ],
+  [
+   "riddim dubstep",
+   20
+  ]
+ ],
  "Víctor Manuelle": [
   [
    "salsa",
@@ -26644,7 +26868,24 @@
    4
   ]
  ],
- "Wooli": [],
+ "Wooli": [
+  [
+   "dubstep",
+   100
+  ],
+  [
+   "melodic dubstep",
+   100
+  ],
+  [
+   "briddim",
+   100
+  ],
+  [
+   "tearout brostep",
+   100
+  ]
+ ],
  "Wuki": [
   [
    "house",
@@ -26714,7 +26955,16 @@
    1
   ]
  ],
- "YALL": [],
+ "YALL": [
+  [
+   "electropop",
+   100
+  ],
+  [
+   "tropical house",
+   100
+  ]
+ ],
  "YOVNGCHIMI": [
   [
    "drill",
