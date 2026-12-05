@@ -31,7 +31,7 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: data/raw/cache.db
-          key: play-cache-${{ github.run_id }}
+          key: play-cache-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: play-cache-
 
       - name: Pull recent plays from Spotify and rebuild data
@@ -49,7 +49,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: data/raw/cache.db
-          key: play-cache-${{ github.run_id }}
+          key: play-cache-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Commit changes
         run: |

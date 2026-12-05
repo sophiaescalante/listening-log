@@ -901,7 +901,7 @@
       var d = new Date(meta.generated_at);
       if (!isNaN(d)) when = "Updated " + d.toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" }) + ". ";
     }
-    f.textContent = when + "Plays come from Last.fm. Times are in " + (meta.timezone || "local time") + ". Genres are Last.fm tags, plus a few I set by hand.";
+    f.textContent = when + "Plays come from Spotify (Last.fm before Dec 2026). Times are in " + (meta.timezone || "local time") + ". Genres are Last.fm tags, plus a few I set by hand.";
   }
 
   function start(loaded) {

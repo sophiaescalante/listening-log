@@ -1,7 +1,7 @@
 """Pulls your recently played tracks from Spotify (free, no Last.fm Pro needed).
 
-Spotify only remembers your last 50 plays, so this runs every hour (see the
-GitHub workflow) and adds anything new to the local SQLite cache. Each play's
+Spotify only remembers your last 50 plays, so this runs every 30 minutes (see
+the GitHub workflow) and adds anything new to the local SQLite cache. Each play's
 Spotify ID and album cover come along for free, so the preview player and
 cover art no longer need a search.
 

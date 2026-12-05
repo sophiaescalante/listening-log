@@ -138,8 +138,9 @@ def main():
     hours, art = build_hours(plays)
 
     # Spotify only remembers the last 50 plays, so the cache may not reach back
-    # very far. Everything BEFORE the first hour in the cache is kept exactly as
-    # it was in the committed files; only hours from there on are rebuilt.
+    # very far (or may have gaps if GitHub dropped it). So every hour already in
+    # the committed files is kept, and an hour is only replaced when the cache
+    # has at least as many plays for it (a rebuilt hour is never a downgrade).
     first_hour = plays[0]["hour"]
 
     # Spotify track IDs for the preview player, most-played tracks first.
@@ -156,12 +157,10 @@ def main():
     changed = 0
     for month in sorted(by_month):
         old = load_existing(month)
-        merged = {h: r for h, r in old.get("hours", {}).items() if h < first_hour}
-        # the first hour may have started before the cache's window: keep the old one
-        if first_hour in old.get("hours", {}) and first_hour in by_month[month]:
-            merged[first_hour] = old["hours"][first_hour]
+        merged = dict(old.get("hours", {}))
         for h, r in by_month[month].items():
-            merged.setdefault(h, r)
+            if h not in merged or r["n"] >= merged[h].get("n", 0):
+                merged[h] = r
         merged = dict(sorted(merged.items()))
 
         month_art = dict(old.get("art", {}))
@@ -196,7 +195,7 @@ def main():
         }))
 
     status = "Updated" if changed or previous != months else "No changes to"
-    print(f"{status} data: {len(plays)} cached plays from {first_hour}, "
+    print(f"{status} data: {len(plays)} cached plays since {first_hour}, "
           f"{len(months)} month file(s) in {OUT_DIR}/")
 
 
