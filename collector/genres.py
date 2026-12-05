@@ -57,7 +57,8 @@ def strip_accents(text):
 
 def fetch_raw(name):
     """Ask Last.fm for an artist's tags. Returns [[tag, score], ...]."""
-    r = requests.get(
+    try:
+        r = requests.get(
         LASTFM_URL,
         params={
             "method": "artist.gettoptags",
@@ -67,7 +68,10 @@ def fetch_raw(name):
             "autocorrect": 1,
         },
         timeout=10,
-    )
+        )
+    except requests.RequestException as e:
+        print(f"Last.fm tag lookup failed for {name!r}: {e}")
+        return None
     time.sleep(0.25)  # stay polite with Last.fm's rate limits
     try:
         data = r.json()
@@ -115,24 +119,49 @@ def spotify_tags(artist):
     return [[g.lower(), 100] for g in info.get("genres", [])]
 
 
+# Saved instead of [] once Spotify has also been asked and had no genres, so we
+# don't ask again every run. Score 0 means split_tags ignores it.
+CHECKED_SPOTIFY = ["(no genres on spotify)", 0]
+
+
+def with_spotify(artist, raw):
+    """raw is Last.fm's answer: tags, [] (none), or None (couldn't ask).
+
+    Returns (tags, save_it). Tries Spotify whenever Last.fm had nothing.
+    """
+    if raw:
+        return raw, True
+    sp = spotify_tags(artist)
+    if sp:
+        return sp, True
+    if sp == []:
+        return [CHECKED_SPOTIFY], True   # both sources checked: no genres
+    # Spotify couldn't be asked (no ID yet / no creds / error)
+    return [], raw is not None           # keep Last.fm's real "none"; retry failures
+
+
 def get_raw_tags(artist):
     cache = load_cache()
     if artist in cache:
-        return cache[artist]
+        cached = cache[artist]
+        if cached:                       # real tags, or already checked on Spotify
+            return cached
+        tags, save = with_spotify(artist, None)  # old empty entry: give Spotify a try
+        if tags and save:
+            cache[artist] = tags
+            save_cache()
+        return tags
 
     raw = fetch_raw(artist)
     plain = strip_accents(artist)
     if not raw and raw is not None and plain != artist:
         raw = fetch_raw(plain)
-    if raw is None:
-        raw = spotify_tags(artist)  # Last.fm unavailable: ask Spotify instead
-    if raw is None:
-        return []  # both failed this time; try again next run instead of caching
 
-    # Cache misses too, so we never re-query artists with no tags
-    cache[artist] = raw
-    save_cache()
-    return raw
+    tags, save = with_spotify(artist, raw)
+    if save:
+        cache[artist] = tags
+        save_cache()
+    return tags
 
 
 def split_tags(artist, raw):
