@@ -9,7 +9,8 @@ from dotenv import load_dotenv
 load_dotenv()
 API_KEY = os.getenv("LASTFM_API_KEY")
 LASTFM_URL = "https://ws.audioscrobbler.com/2.0/"
-TAGS_PATH = "data/artist_tags.json"          # cache of Last.fm tags (committed)
+TAGS_PATH = "data/artist_tags.json"          # cache of artist tags (committed)
+ARTIST_IDS_PATH = "data/spotify_artists.json"  # artist -> Spotify ID (from collect_spotify.py)
 OVERRIDES_PATH = "data/genre_overrides.json"  # genres you assign by hand
 MIN_TAG_COUNT = 20  # ignore tags Last.fm scores below this (0-100)
 
@@ -83,6 +84,37 @@ def fetch_raw(name):
     return [[t["name"].lower(), int(t["count"])] for t in tags]
 
 
+_spotify = None
+
+
+def spotify_tags(artist):
+    """Spotify's genres for an artist, as [[genre, 100], ...]. None if we can't ask.
+
+    Used when Last.fm's tag lookup isn't available (it now requires Last.fm Pro).
+    Uses the app's client credentials, and the artist ID saved by collect_spotify.py.
+    """
+    global _spotify
+    try:
+        with open(ARTIST_IDS_PATH, encoding="utf-8") as f:
+            artist_id = json.load(f).get(artist)
+    except (FileNotFoundError, ValueError):
+        artist_id = None
+    if not artist_id or not (os.getenv("SPOTIPY_CLIENT_ID") and os.getenv("SPOTIPY_CLIENT_SECRET")):
+        return None
+    try:
+        if _spotify is None:
+            import spotipy
+            from spotipy.oauth2 import SpotifyClientCredentials
+            _spotify = spotipy.Spotify(auth_manager=SpotifyClientCredentials(),
+                                       requests_timeout=15, retries=0, status_retries=0)
+        info = _spotify.artist(artist_id)
+        time.sleep(0.1)
+    except Exception as e:  # rate limit, outage, removed endpoint: try again next run
+        print(f"Spotify genre lookup failed for {artist!r}: {e}")
+        return None
+    return [[g.lower(), 100] for g in info.get("genres", [])]
+
+
 def get_raw_tags(artist):
     cache = load_cache()
     if artist in cache:
@@ -93,7 +125,9 @@ def get_raw_tags(artist):
     if not raw and raw is not None and plain != artist:
         raw = fetch_raw(plain)
     if raw is None:
-        return []  # lookup failed this time; try again next run instead of caching
+        raw = spotify_tags(artist)  # Last.fm unavailable: ask Spotify instead
+    if raw is None:
+        return []  # both failed this time; try again next run instead of caching
 
     # Cache misses too, so we never re-query artists with no tags
     cache[artist] = raw

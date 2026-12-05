@@ -9,6 +9,7 @@ Needs these environment variables (in .env locally, repo secrets on GitHub):
     SPOTIPY_CLIENT_ID, SPOTIPY_CLIENT_SECRET   your Spotify app
     SPOTIFY_REFRESH_TOKEN                      from `python collector/spotify_login.py`
 """
+import json
 import os
 import sqlite3
 from datetime import datetime
@@ -19,6 +20,23 @@ from spotipy.cache_handler import MemoryCacheHandler
 from spotipy.oauth2 import SpotifyOAuth
 
 from spotify_ids import key_for, load_ids, save_ids
+
+ARTIST_IDS_PATH = "data/spotify_artists.json"  # artist name -> Spotify artist ID (for genres)
+
+
+def load_artist_ids():
+    try:
+        with open(ARTIST_IDS_PATH, encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, ValueError):
+        return {}
+
+
+def save_artist_ids(ids):
+    os.makedirs(os.path.dirname(ARTIST_IDS_PATH), exist_ok=True)
+    with open(ARTIST_IDS_PATH, "w", encoding="utf-8") as f:
+        json.dump(ids, f, ensure_ascii=False, indent=0, sort_keys=True)
+        f.write("\n")
 
 load_dotenv()
 DB_PATH = "data/raw/cache.db"
@@ -69,6 +87,7 @@ def main():
     sp = make_client()
     conn = get_db()
     ids = load_ids()
+    artist_ids = load_artist_ids()
 
     items = sp.current_user_recently_played(limit=50).get("items", [])
     added = 0
@@ -86,8 +105,11 @@ def main():
         added += cur.rowcount
         if t.get("id"):
             ids[key_for(artist, t["name"])] = t["id"]  # exact ID, no search needed
+        if t.get("artists") and t["artists"][0].get("id"):
+            artist_ids[artist] = t["artists"][0]["id"]
     conn.commit()
     save_ids(ids)
+    save_artist_ids(artist_ids)
 
     total = conn.execute("SELECT COUNT(*) FROM scrobbles").fetchone()[0]
     print(f"Fetched {len(items)} recent plays, {added} new. Cache now has {total}.")
