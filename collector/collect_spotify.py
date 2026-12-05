@@ -34,9 +34,11 @@ def load_artist_ids():
 
 def save_artist_ids(ids):
     os.makedirs(os.path.dirname(ARTIST_IDS_PATH), exist_ok=True)
-    with open(ARTIST_IDS_PATH, "w", encoding="utf-8") as f:
+    tmp = ARTIST_IDS_PATH + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
         json.dump(ids, f, ensure_ascii=False, indent=0, sort_keys=True)
         f.write("\n")
+    os.replace(tmp, ARTIST_IDS_PATH)  # all-or-nothing, so a crash can't leave half a file
 
 load_dotenv()
 DB_PATH = "data/raw/cache.db"
