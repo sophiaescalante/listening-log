@@ -2500,6 +2500,36 @@
    1
   ]
  ],
+ "Beach Bunny": [
+  [
+   "indie rock",
+   100
+  ],
+  [
+   "indie pop",
+   100
+  ],
+  [
+   "power pop",
+   40
+  ],
+  [
+   "indie",
+   40
+  ],
+  [
+   "pop",
+   20
+  ],
+  [
+   "pop rock",
+   20
+  ],
+  [
+   "alternative pop",
+   20
+  ]
+ ],
  "Bebe Rexha": [
   [
    "pop",
@@ -5580,6 +5610,12 @@
   [
    "dj antoine",
    1
+  ]
+ ],
+ "DJ Chulo NYC": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "DJ Fresh": [
@@ -11746,6 +11782,40 @@
   [
    "edm",
    1
+  ]
+ ],
+ "Ivy Queen": [
+  [
+   "hip hop",
+   100
+  ],
+  [
+   "latin",
+   100
+  ],
+  [
+   "reggaeton",
+   100
+  ],
+  [
+   "latin pop",
+   50
+  ],
+  [
+   "international",
+   50
+  ],
+  [
+   "tropical",
+   50
+  ],
+  [
+   "latin rap",
+   50
+  ],
+  [
+   "urbano",
+   50
   ]
  ],
  "J Balvin": [
@@ -19089,6 +19159,40 @@
    1
   ]
  ],
+ "Otto Knows": [
+  [
+   "progressive house",
+   100
+  ],
+  [
+   "electronic",
+   50
+  ],
+  [
+   "pop",
+   50
+  ],
+  [
+   "dance",
+   50
+  ],
+  [
+   "house",
+   50
+  ],
+  [
+   "dance-pop",
+   50
+  ],
+  [
+   "club",
+   50
+  ],
+  [
+   "edm",
+   50
+  ]
+ ],
  "OutKast": [
   [
    "hip-hop",
@@ -20402,6 +20506,20 @@
   [
    "british",
    1
+  ]
+ ],
+ "Rae Sremmurd": [
+  [
+   "hip hop",
+   100
+  ],
+  [
+   "pop rap",
+   33
+  ],
+  [
+   "trap",
+   33
   ]
  ],
  "Ragie Ban": [],
