@@ -3732,6 +3732,40 @@
    1
   ]
  ],
+ "Bruce Springsteen": [
+  [
+   "rock",
+   100
+  ],
+  [
+   "heartland rock",
+   74
+  ],
+  [
+   "americana",
+   47
+  ],
+  [
+   "singer-songwriter",
+   42
+  ],
+  [
+   "pop rock",
+   26
+  ],
+  [
+   "folk",
+   21
+  ],
+  [
+   "american",
+   21
+  ],
+  [
+   "usa",
+   20
+  ]
+ ],
  "Bystander": [
   [
    "aor",
@@ -5105,6 +5139,40 @@
    7
   ]
  ],
+ "Clairo": [
+  [
+   "bedroom pop",
+   100
+  ],
+  [
+   "pop",
+   75
+  ],
+  [
+   "indie pop",
+   75
+  ],
+  [
+   "gen z",
+   75
+  ],
+  [
+   "indie",
+   50
+  ],
+  [
+   "2020s",
+   50
+  ],
+  [
+   "singer-songwriter",
+   25
+  ],
+  [
+   "alternative",
+   25
+  ]
+ ],
  "Cloonee": [
   [
    "house",
@@ -6372,6 +6440,32 @@
   [
    "all",
    1
+  ]
+ ],
+ "Daryl Hall & John Oates": [
+  [
+   "pop rock",
+   100
+  ],
+  [
+   "pop",
+   50
+  ],
+  [
+   "soft rock",
+   50
+  ],
+  [
+   "new wave",
+   33
+  ],
+  [
+   "blue-eyed soul",
+   33
+  ],
+  [
+   "pop soul",
+   20
   ]
  ],
  "David Guetta": [
@@ -11424,6 +11518,40 @@
   [
    "spanish pop",
    1
+  ]
+ ],
+ "Hoobastank": [
+  [
+   "alternative rock",
+   100
+  ],
+  [
+   "rock",
+   40
+  ],
+  [
+   "pop",
+   20
+  ],
+  [
+   "hard rock",
+   20
+  ],
+  [
+   "nu metal",
+   20
+  ],
+  [
+   "post-grunge",
+   20
+  ],
+  [
+   "j-rock",
+   20
+  ],
+  [
+   "alternative metal",
+   20
   ]
  ],
  "Hotel Ugly": [
@@ -17282,6 +17410,40 @@
    1
   ]
  ],
+ "Mazzy Star": [
+  [
+   "dream pop",
+   100
+  ],
+  [
+   "slowcore",
+   56
+  ],
+  [
+   "psychedelic folk",
+   44
+  ],
+  [
+   "alternative rock",
+   33
+  ],
+  [
+   "rock",
+   22
+  ],
+  [
+   "neo-psychedelia",
+   22
+  ],
+  [
+   "shoegaze",
+   20
+  ],
+  [
+   "indie rock",
+   20
+  ]
+ ],
  "Meldrop": [
   [
    "usa",
@@ -20636,6 +20798,40 @@
    1
   ]
  ],
+ "Radiohead": [
+  [
+   "alternative rock",
+   100
+  ],
+  [
+   "art rock",
+   70
+  ],
+  [
+   "rock",
+   44
+  ],
+  [
+   "electronic",
+   33
+  ],
+  [
+   "british",
+   33
+  ],
+  [
+   "experimental rock",
+   33
+  ],
+  [
+   "indie rock",
+   20
+  ],
+  [
+   "experimental",
+   20
+  ]
+ ],
  "Rae Sremmurd": [
   [
    "hip hop",
@@ -22382,6 +22578,20 @@
    1
   ]
  ],
+ "She & Him": [
+  [
+   "indie pop",
+   100
+  ],
+  [
+   "alternative country",
+   50
+  ],
+  [
+   "indie folk",
+   50
+  ]
+ ],
  "Shelow Shaq": [
   [
    "latino",
@@ -22578,6 +22788,36 @@
   [
    "nu metal",
    1
+  ]
+ ],
+ "Sixpence None The Richer": [
+  [
+   "rock",
+   100
+  ],
+  [
+   "pop rock",
+   100
+  ],
+  [
+   "indie pop",
+   67
+  ],
+  [
+   "jangle pop",
+   67
+  ],
+  [
+   "christian rock",
+   67
+  ],
+  [
+   "pop",
+   33
+  ],
+  [
+   "christmas music",
+   33
   ]
  ],
  "Ski Mask the Slump God": [
@@ -24724,6 +24964,40 @@
    1
   ]
  ],
+ "The Cranberries": [
+  [
+   "alternative rock",
+   100
+  ],
+  [
+   "rock",
+   56
+  ],
+  [
+   "jangle pop",
+   31
+  ],
+  [
+   "pop rock",
+   31
+  ],
+  [
+   "dream pop",
+   31
+  ],
+  [
+   "soft rock",
+   20
+  ],
+  [
+   "acoustic rock",
+   20
+  ],
+  [
+   "ethereal wave",
+   20
+  ]
+ ],
  "The Cure": [
   [
    "post-punk",
@@ -24848,6 +25122,12 @@
   [
    "united states",
    2
+  ]
+ ],
+ "The Goo Goo Dolls": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "The Growlers": [
@@ -27257,6 +27537,12 @@
   [
    "east coast",
    1
+  ]
+ ],
+ "Wodd": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "WonkyWilla": [
