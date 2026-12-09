@@ -2932,6 +2932,40 @@
    3
   ]
  ],
+ "Billy Joel": [
+  [
+   "piano rock",
+   100
+  ],
+  [
+   "rock",
+   83
+  ],
+  [
+   "pop",
+   83
+  ],
+  [
+   "soft rock",
+   33
+  ],
+  [
+   "pop rock",
+   33
+  ],
+  [
+   "american",
+   20
+  ],
+  [
+   "singer-songwriter",
+   20
+  ],
+  [
+   "classic rock",
+   20
+  ]
+ ],
  "Binki": [
   [
    "experimental",
@@ -3110,6 +3144,74 @@
   [
    "los angeles",
    66
+  ]
+ ],
+ "Blondie": [
+  [
+   "new wave",
+   100
+  ],
+  [
+   "rock",
+   41
+  ],
+  [
+   "pop",
+   35
+  ],
+  [
+   "disco",
+   35
+  ],
+  [
+   "punk",
+   24
+  ],
+  [
+   "power pop",
+   20
+  ],
+  [
+   "punk rock",
+   20
+  ],
+  [
+   "pop rock",
+   20
+  ]
+ ],
+ "Blood Orange": [
+  [
+   "indie pop",
+   100
+  ],
+  [
+   "baroque pop",
+   100
+  ],
+  [
+   "funk",
+   100
+  ],
+  [
+   "soul",
+   100
+  ],
+  [
+   "post-hardcore",
+   100
+  ],
+  [
+   "country",
+   100
+  ],
+  [
+   "folk",
+   100
+  ],
+  [
+   "singer-songwriter",
+   100
   ]
  ],
  "Blu Detiger": [
@@ -3763,6 +3865,40 @@
   ],
   [
    "usa",
+   20
+  ]
+ ],
+ "Bruno Mars": [
+  [
+   "pop",
+   100
+  ],
+  [
+   "funk",
+   43
+  ],
+  [
+   "r&b",
+   36
+  ],
+  [
+   "hip hop",
+   20
+  ],
+  [
+   "contemporary r&b",
+   20
+  ],
+  [
+   "rock",
+   20
+  ],
+  [
+   "new wave",
+   20
+  ],
+  [
+   "reggae",
    20
   ]
  ],
@@ -8634,6 +8770,40 @@
    1
   ]
  ],
+ "Empire Of The Sun": [
+  [
+   "electronic",
+   100
+  ],
+  [
+   "electropop",
+   50
+  ],
+  [
+   "synthpop",
+   33
+  ],
+  [
+   "pop",
+   20
+  ],
+  [
+   "electronica",
+   20
+  ],
+  [
+   "synth-pop",
+   20
+  ],
+  [
+   "psychedelic",
+   20
+  ],
+  [
+   "dance-pop",
+   20
+  ]
+ ],
  "Empire of the Sun": [
   [
    "electronic",
@@ -9112,6 +9282,12 @@
   [
    "funk_add_to_lidarr_batch_9",
    3
+  ]
+ ],
+ "Fallon": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Far East Movement": [
@@ -12816,6 +12992,32 @@
    1
   ]
  ],
+ "Jimin": [
+  [
+   "pop",
+   100
+  ],
+  [
+   "ballad",
+   100
+  ],
+  [
+   "dance-pop",
+   100
+  ],
+  [
+   "k-pop",
+   50
+  ],
+  [
+   "edm",
+   50
+  ],
+  [
+   "r&b",
+   50
+  ]
+ ],
  "Joe Arroyo": [
   [
    "salsa",
@@ -13695,6 +13897,32 @@
   [
    "canadian",
    1
+  ]
+ ],
+ "KETTAMA": [
+  [
+   "house",
+   100
+  ],
+  [
+   "techno",
+   100
+  ],
+  [
+   "garage house",
+   100
+  ],
+  [
+   "speed garage",
+   100
+  ],
+  [
+   "euro trance",
+   100
+  ],
+  [
+   "hardgroove techno",
+   100
   ]
  ],
  "KI/KI": [
@@ -15207,6 +15435,12 @@
    8
   ]
  ],
+ "Lavern": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Layz": [
   [
    "grime",
@@ -15443,6 +15677,40 @@
   [
    "singer-songwriter",
    1
+  ]
+ ],
+ "Leona Lewis": [
+  [
+   "pop",
+   100
+  ],
+  [
+   "contemporary r&b",
+   100
+  ],
+  [
+   "dance-pop",
+   67
+  ],
+  [
+   "british",
+   33
+  ],
+  [
+   "uk",
+   33
+  ],
+  [
+   "electropop",
+   33
+  ],
+  [
+   "female vocals",
+   33
+  ],
+  [
+   "x factor",
+   33
   ]
  ],
  "Level Up": [
@@ -18544,6 +18812,40 @@
    1
   ]
  ],
+ "Neil Young": [
+  [
+   "rock",
+   100
+  ],
+  [
+   "folk rock",
+   82
+  ],
+  [
+   "country rock",
+   73
+  ],
+  [
+   "folk",
+   45
+  ],
+  [
+   "canadian",
+   36
+  ],
+  [
+   "hard rock",
+   27
+  ],
+  [
+   "classic rock",
+   27
+  ],
+  [
+   "country",
+   20
+  ]
+ ],
  "Nelly Furtado": [
   [
    "pop",
@@ -19557,6 +19859,40 @@
   [
    "pop",
    1
+  ]
+ ],
+ "Outkast": [
+  [
+   "hip hop",
+   100
+  ],
+  [
+   "southern hip hop",
+   60
+  ],
+  [
+   "pop rap",
+   30
+  ],
+  [
+   "pop",
+   20
+  ],
+  [
+   "funk",
+   20
+  ],
+  [
+   "neo-soul",
+   20
+  ],
+  [
+   "dirty south",
+   20
+  ],
+  [
+   "contemporary r&b",
+   20
   ]
  ],
  "Overmono": [
@@ -25192,6 +25528,20 @@
    2
   ]
  ],
+ "The Game": [
+  [
+   "hip hop",
+   100
+  ],
+  [
+   "gangsta rap",
+   50
+  ],
+  [
+   "rap",
+   20
+  ]
+ ],
  "The Goo Goo Dolls": [
   [
    "(no genres found)",
@@ -27008,6 +27358,12 @@
    1
   ]
  ],
+ "Videoclub": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Vintage Culture": [
   [
    "house",
@@ -28509,6 +28865,40 @@
   [
    "(no genres found)",
    0
+  ]
+ ],
+ "a-ha": [
+  [
+   "new wave",
+   100
+  ],
+  [
+   "pop",
+   53
+  ],
+  [
+   "norwegian",
+   40
+  ],
+  [
+   "synth-pop",
+   33
+  ],
+  [
+   "synthpop",
+   20
+  ],
+  [
+   "dance-pop",
+   20
+  ],
+  [
+   "1980s",
+   20
+  ],
+  [
+   "1990s",
+   20
   ]
  ],
  "almost a.m.": [
