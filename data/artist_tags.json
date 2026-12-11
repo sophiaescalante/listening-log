@@ -891,6 +891,40 @@
    2
   ]
  ],
+ "Alessia Cara": [
+  [
+   "pop",
+   100
+  ],
+  [
+   "r&b",
+   60
+  ],
+  [
+   "soul",
+   40
+  ],
+  [
+   "contemporary r&b",
+   40
+  ],
+  [
+   "alternative r&b",
+   40
+  ],
+  [
+   "vocalist",
+   20
+  ],
+  [
+   "musician",
+   20
+  ],
+  [
+   "lyricist",
+   20
+  ]
+ ],
  "Alesso": [
   [
    "house",
@@ -10816,6 +10850,40 @@
    66
   ]
  ],
+ "Gorillaz": [
+  [
+   "electronic",
+   100
+  ],
+  [
+   "alternative rock",
+   95
+  ],
+  [
+   "trip hop",
+   86
+  ],
+  [
+   "hip hop",
+   76
+  ],
+  [
+   "electropop",
+   62
+  ],
+  [
+   "virtual band",
+   38
+  ],
+  [
+   "alternative dance",
+   33
+  ],
+  [
+   "art pop",
+   33
+  ]
+ ],
  "Goth Babe": [
   [
    "dream pop",
@@ -20081,6 +20149,16 @@
    4
   ]
  ],
+ "PEEKABOO": [
+  [
+   "dubstep",
+   100
+  ],
+  [
+   "electronic",
+   50
+  ]
+ ],
  "POLOVICH": [],
  "Pablow": [
   [
@@ -26806,6 +26884,36 @@
   [
    "canadian hip hop",
    1
+  ]
+ ],
+ "Tove Lo": [
+  [
+   "electropop",
+   100
+  ],
+  [
+   "dance-pop",
+   50
+  ],
+  [
+   "female vocals",
+   33
+  ],
+  [
+   "pop",
+   20
+  ],
+  [
+   "indie pop",
+   20
+  ],
+  [
+   "alternative pop",
+   20
+  ],
+  [
+   "contemporary r&b",
+   20
   ]
  ],
  "Train": [
