@@ -5824,6 +5824,12 @@
    2
   ]
  ],
+ "DEKKO": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "DJ Antoine": [
   [
    "house",
@@ -8406,6 +8412,40 @@
   [
    "british music",
    1
+  ]
+ ],
+ "Electric Light Orchestra": [
+  [
+   "progressive rock",
+   100
+  ],
+  [
+   "art rock",
+   67
+  ],
+  [
+   "pop rock",
+   40
+  ],
+  [
+   "symphonic rock",
+   27
+  ],
+  [
+   "symphonic prog",
+   27
+  ],
+  [
+   "rock",
+   20
+  ],
+  [
+   "pop",
+   20
+  ],
+  [
+   "progressive",
+   20
   ]
  ],
  "Eli Brown": [
@@ -15102,6 +15142,12 @@
    1
   ]
  ],
+ "LATIN MAFIA": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "LEMONADE BABY": [
   [
    "dance",
@@ -18648,6 +18694,12 @@
    1
   ]
  ],
+ "NEIL FRANCES": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "NEO_G": [
   [
    "(no genres found)",
@@ -20792,6 +20844,40 @@
    1
   ]
  ],
+ "Pop Smoke": [
+  [
+   "hip hop",
+   100
+  ],
+  [
+   "rap",
+   67
+  ],
+  [
+   "english",
+   67
+  ],
+  [
+   "death by murder",
+   67
+  ],
+  [
+   "drill",
+   33
+  ],
+  [
+   "east coast hip hop",
+   33
+  ],
+  [
+   "trap",
+   33
+  ],
+  [
+   "2020s",
+   33
+  ]
+ ],
  "Porter Robinson": [
   [
    "electro house",
@@ -22854,6 +22940,12 @@
    1
   ]
  ],
+ "Sebastián Romero": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Selena Gomez": [
   [
    "pop",
@@ -23540,6 +23632,12 @@
   [
    "experimental",
    1
+  ]
+ ],
+ "Social Club Misfits": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Sodown": [
@@ -28462,6 +28560,40 @@
    1
   ]
  ],
+ "Yeasayer": [
+  [
+   "indie rock",
+   100
+  ],
+  [
+   "post-rock",
+   50
+  ],
+  [
+   "alternative rock",
+   50
+  ],
+  [
+   "singer-songwriter",
+   50
+  ],
+  [
+   "electropop",
+   50
+  ],
+  [
+   "lo-fi",
+   50
+  ],
+  [
+   "psychedelic pop",
+   50
+  ],
+  [
+   "experimental rock",
+   50
+  ]
+ ],
  "Yng Lvcas": [
   [
    "reggaeton",
@@ -28528,6 +28660,40 @@
   [
    "hip-hop",
    8
+  ]
+ ],
+ "Young Fathers": [
+  [
+   "hip hop",
+   100
+  ],
+  [
+   "pop",
+   67
+  ],
+  [
+   "dance",
+   33
+  ],
+  [
+   "house",
+   33
+  ],
+  [
+   "hip-hop",
+   33
+  ],
+  [
+   "electronica",
+   33
+  ],
+  [
+   "breakbeat",
+   33
+  ],
+  [
+   "breaks",
+   33
   ]
  ],
  "Young Miko": [
@@ -29313,7 +29479,12 @@
    0
   ]
  ],
- "eric404": [],
+ "eric404": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "fallon": [
   [
    "hard rock",
@@ -29485,6 +29656,12 @@
   ]
  ],
  "jigitz": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
+ "kysa": [
   [
    "(no genres found)",
    0
