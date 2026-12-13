@@ -17704,6 +17704,40 @@
    1
   ]
  ],
+ "Marina": [
+  [
+   "pop",
+   100
+  ],
+  [
+   "electropop",
+   75
+  ],
+  [
+   "indie pop",
+   50
+  ],
+  [
+   "alternative pop",
+   42
+  ],
+  [
+   "dance-pop",
+   25
+  ],
+  [
+   "indie",
+   20
+  ],
+  [
+   "alternative",
+   20
+  ],
+  [
+   "alternative rock",
+   20
+  ]
+ ],
  "Marlon Hoffstadt": [
   [
    "pop",
@@ -30115,6 +30149,12 @@
   [
    "latincore",
    7
+  ]
+ ],
+ "problem solved": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "projektbau": [
