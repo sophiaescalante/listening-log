@@ -280,6 +280,12 @@
    1
   ]
  ],
+ "AKRUX": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "ALLEYCVT": [
   [
    "edm",
@@ -1693,6 +1699,20 @@
   [
    "reggaeton",
    16
+  ]
+ ],
+ "Arlie": [
+  [
+   "alternative pop",
+   100
+  ],
+  [
+   "indie pop",
+   100
+  ],
+  [
+   "indie rock",
+   100
   ]
  ],
  "Artemas": [
@@ -5667,6 +5687,32 @@
    1
   ]
  ],
+ "Crumb": [
+  [
+   "bedroom pop",
+   100
+  ],
+  [
+   "alternative",
+   33
+  ],
+  [
+   "psychedelic rock",
+   33
+  ],
+  [
+   "psychedelic pop",
+   33
+  ],
+  [
+   "neo-psychedelia",
+   33
+  ],
+  [
+   "neo-psychedelic",
+   33
+  ]
+ ],
  "Crunkz": [
   [
    "german",
@@ -7207,6 +7253,20 @@
    1
   ]
  ],
+ "Dinah Shore": [
+  [
+   "vocal jazz",
+   100
+  ],
+  [
+   "traditional pop",
+   100
+  ],
+  [
+   "2008 universal fire victim",
+   100
+  ]
+ ],
  "Dinamarca": [
   [
    "electronic",
@@ -7453,6 +7513,28 @@
   [
    "tropical house",
    2
+  ]
+ ],
+ "Distinct Motive": [
+  [
+   "dubstep",
+   100
+  ],
+  [
+   "dub",
+   100
+  ],
+  [
+   "bass music",
+   100
+  ],
+  [
+   "riddim",
+   100
+  ],
+  [
+   "riddim dubstep",
+   100
   ]
  ],
  "Dj Bountyhunter": [
@@ -7945,6 +8027,12 @@
   [
    "heavy metal",
    1
+  ]
+ ],
+ "Dre'es": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Dreamer Isioma": [
@@ -9787,6 +9875,12 @@
   [
    "indie rock",
    1
+  ]
+ ],
+ "Feng Suave": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Fezzo": [],
@@ -13138,6 +13232,12 @@
    1
   ]
  ],
+ "Jelani Aryeh": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Jerry Di": [
   [
    "latin",
@@ -14113,6 +14213,12 @@
    10
   ]
  ],
+ "K. Roosevelt": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "KAILA": [
   [
    "hardcore",
@@ -14785,6 +14891,40 @@
   [
    "art pop",
    1
+  ]
+ ],
+ "Kevin Abstract": [
+  [
+   "rap",
+   100
+  ],
+  [
+   "pop",
+   50
+  ],
+  [
+   "hip-hop",
+   50
+  ],
+  [
+   "singer-songwriter",
+   50
+  ],
+  [
+   "hip hop",
+   50
+  ],
+  [
+   "producer",
+   50
+  ],
+  [
+   "director",
+   50
+  ],
+  [
+   "pop rap",
+   50
   ]
  ],
  "Kevin Kaarl": [
@@ -18784,6 +18924,24 @@
    1
   ]
  ],
+ "Monsune": [
+  [
+   "bedroom pop",
+   100
+  ],
+  [
+   "soul",
+   100
+  ],
+  [
+   "r&b",
+   100
+  ],
+  [
+   "indie pop",
+   100
+  ]
+ ],
  "Monty Kiddo": [
   [
    "house",
@@ -21742,6 +21900,12 @@
    1
   ]
  ],
+ "Racoma": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Radiohead": [
   [
    "alternative rock",
@@ -22024,6 +22188,20 @@
   [
    "melodic dubstep",
    1
+  ]
+ ],
+ "Reaper": [
+  [
+   "electronic",
+   100
+  ],
+  [
+   "electro",
+   50
+  ],
+  [
+   "techno",
+   50
   ]
  ],
  "Red Hot Chili Peppers": [
@@ -24294,6 +24472,12 @@
    2
   ]
  ],
+ "Souly Had": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Sous-Sol": [
   [
    "house",
@@ -25308,6 +25492,12 @@
   [
    "usa",
    25
+  ]
+ ],
+ "Tashaki Miyaki": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Tate McRae": [
@@ -27278,6 +27468,12 @@
    1
   ]
  ],
+ "Tom The Mail Man": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Tony Dize": [
   [
    "reggaeton",
@@ -28016,6 +28212,20 @@
    1
   ]
  ],
+ "VIKA": [
+  [
+   "ambient",
+   100
+  ],
+  [
+   "drone",
+   100
+  ],
+  [
+   "space ambient",
+   100
+  ]
+ ],
  "Verzache": [
   [
    "canadian",
@@ -28162,6 +28372,12 @@
   [
    "victor manuelle",
    1
+  ]
+ ],
+ "WILLIS": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "WOOLI": [
@@ -29054,6 +29270,12 @@
    50
   ]
  ],
+ "Yeek": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Yng Lvcas": [
   [
    "reggaeton",
@@ -29697,6 +29919,40 @@
    33
   ]
  ],
+ "bbno$": [
+  [
+   "hip hop",
+   100
+  ],
+  [
+   "pop rap",
+   100
+  ],
+  [
+   "trap",
+   80
+  ],
+  [
+   "electronic",
+   40
+  ],
+  [
+   "alternative hip hop",
+   40
+  ],
+  [
+   "underground hip hop",
+   40
+  ],
+  [
+   "contemporary r&b",
+   40
+  ],
+  [
+   "cloud rap",
+   40
+  ]
+ ],
  "beabadoobee": [
   [
    "indie pop",
@@ -29985,6 +30241,12 @@
   [
    "heavy metal",
    3
+  ]
+ ],
+ "flipturn": [
+  [
+   "indie rock",
+   100
   ]
  ],
  "gianni & kyle": [
