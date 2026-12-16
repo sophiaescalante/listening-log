@@ -3680,6 +3680,16 @@
    1
   ]
  ],
+ "Borgore": [
+  [
+   "dubstep",
+   100
+  ],
+  [
+   "electronic",
+   33
+  ]
+ ],
  "Boy Wonder Cf": [
   [
    "pop",
@@ -7160,6 +7170,12 @@
   [
    "melbourne bounce",
    1
+  ]
+ ],
+ "Desren": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Dev": [
@@ -12041,6 +12057,12 @@
    1
   ]
  ],
+ "Heyz": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Hidanny!!": [],
  "Hippie Sabotage": [
   [
@@ -12184,6 +12206,12 @@
   [
    "alternative metal",
    20
+  ]
+ ],
+ "Hostage Situation": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Hotel Ugly": [
@@ -15534,6 +15562,12 @@
   [
    "australian",
    8
+  ]
+ ],
+ "LEVEL UP": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "LMFAO": [
@@ -20692,6 +20726,24 @@
    100
   ]
  ],
+ "Palace": [
+  [
+   "alternative rock",
+   100
+  ],
+  [
+   "singer-songwriter",
+   100
+  ],
+  [
+   "alt-country",
+   100
+  ],
+  [
+   "united states",
+   100
+  ]
+ ],
  "Palm": [
   [
    "math rock",
@@ -23380,6 +23432,12 @@
   [
    "progressive house",
    1
+  ]
+ ],
+ "Santea2": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Santo & Johnny": [
@@ -28212,6 +28270,40 @@
    1
   ]
  ],
+ "Unknown Mortal Orchestra": [
+  [
+   "indie rock",
+   100
+  ],
+  [
+   "psychedelic rock",
+   100
+  ],
+  [
+   "indie",
+   40
+  ],
+  [
+   "lo-fi",
+   40
+  ],
+  [
+   "psychedelic",
+   40
+  ],
+  [
+   "psychedelic pop",
+   40
+  ],
+  [
+   "garage rock",
+   40
+  ],
+  [
+   "alternative",
+   20
+  ]
+ ],
  "VIKA": [
   [
    "ambient",
@@ -29274,6 +29366,12 @@
   [
    "(no genres found)",
    0
+  ]
+ ],
+ "Ylvis": [
+  [
+   "comedy",
+   100
   ]
  ],
  "Yng Lvcas": [
