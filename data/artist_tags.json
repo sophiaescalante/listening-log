@@ -1355,6 +1355,12 @@
    3
   ]
  ],
+ "Amour Propre": [
+  [
+   "dance",
+   100
+  ]
+ ],
  "Andre Flores": [],
  "Angel y Khriz": [
   [
@@ -4901,6 +4907,24 @@
   [
    "jung kook",
    1
+  ]
+ ],
+ "Charlotte Plank": [
+  [
+   "pop",
+   100
+  ],
+  [
+   "drum and bass",
+   100
+  ],
+  [
+   "electropop",
+   100
+  ],
+  [
+   "liquid drum and bass",
+   100
   ]
  ],
  "Cheat Codes": [
@@ -21079,6 +21103,32 @@
    1
   ]
  ],
+ "Peaches": [
+  [
+   "electroclash",
+   100
+  ],
+  [
+   "electronic",
+   33
+  ],
+  [
+   "dance",
+   33
+  ],
+  [
+   "electronica",
+   33
+  ],
+  [
+   "dance-punk",
+   33
+  ],
+  [
+   "synthpunk",
+   33
+  ]
+ ],
  "Peggy Gou": [
   [
    "house",
@@ -21845,6 +21895,24 @@
   [
    "hip-hop",
    1
+  ]
+ ],
+ "Prince Royce": [
+  [
+   "bachata",
+   100
+  ],
+  [
+   "latin",
+   67
+  ],
+  [
+   "latin pop",
+   33
+  ],
+  [
+   "pop",
+   33
   ]
  ],
  "Princesa Alba": [
@@ -25893,6 +25961,12 @@
   [
    "alternative",
    1
+  ]
+ ],
+ "Tazu": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Tchami": [
