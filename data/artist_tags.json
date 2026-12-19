@@ -668,6 +668,32 @@
    4
   ]
  ],
+ "Aitch": [
+  [
+   "hip hop",
+   100
+  ],
+  [
+   "uk drill",
+   100
+  ],
+  [
+   "grime",
+   100
+  ],
+  [
+   "british hip hop",
+   50
+  ],
+  [
+   "2020s",
+   50
+  ],
+  [
+   "trap",
+   50
+  ]
+ ],
  "Al Martino": [
   [
    "swing",
@@ -9606,6 +9632,12 @@
    1
   ]
  ],
+ "FISHER": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Fake Blood": [
   [
    "electro",
@@ -16960,6 +16992,40 @@
    1
   ]
  ],
+ "Louis The Child": [
+  [
+   "edm",
+   100
+  ],
+  [
+   "future bass",
+   100
+  ],
+  [
+   "electronic",
+   50
+  ],
+  [
+   "pop",
+   50
+  ],
+  [
+   "dubstep",
+   50
+  ],
+  [
+   "dance",
+   50
+  ],
+  [
+   "electronica",
+   50
+  ],
+  [
+   "grime",
+   50
+  ]
+ ],
  "Louis the Child": [
   [
    "electronic",
@@ -17857,7 +17923,12 @@
    100
   ]
  ],
- "Marco Consonni": [],
+ "Marco Consonni": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Maribou State": [
   [
    "electronic",
@@ -18176,6 +18247,24 @@
   [
    "blues",
    1
+  ]
+ ],
+ "Mason": [
+  [
+   "electronic",
+   100
+  ],
+  [
+   "house",
+   100
+  ],
+  [
+   "tech house",
+   100
+  ],
+  [
+   "electro house",
+   100
   ]
  ],
  "Mason Ignacio": [],
@@ -21806,6 +21895,32 @@
   [
    "english",
    1
+  ]
+ ],
+ "Purple Disco Machine": [
+  [
+   "dance",
+   100
+  ],
+  [
+   "house",
+   100
+  ],
+  [
+   "disco",
+   100
+  ],
+  [
+   "dj",
+   50
+  ],
+  [
+   "producer",
+   50
+  ],
+  [
+   "english",
+   50
   ]
  ],
  "Pusha T": [
