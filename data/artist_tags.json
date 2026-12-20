@@ -19475,6 +19475,12 @@
    66
   ]
  ],
+ "Nash Rly": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Natalia Lafourcade": [
   [
    "pop",
@@ -20448,6 +20454,12 @@
   [
    "uk",
    1
+  ]
+ ],
+ "Omaar": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Omar Apollo": [
@@ -24863,6 +24875,32 @@
    100
   ]
  ],
+ "Space Laces": [
+  [
+   "dubstep",
+   100
+  ],
+  [
+   "electronic",
+   71
+  ],
+  [
+   "electro house",
+   57
+  ],
+  [
+   "complextro",
+   43
+  ],
+  [
+   "bass house",
+   43
+  ],
+  [
+   "riddim dubstep",
+   20
+  ]
+ ],
  "Space Wizard": [
   [
    "hard rock",
@@ -26009,6 +26047,40 @@
   [
    "groove",
    1
+  ]
+ ],
+ "Teddy Killerz": [
+  [
+   "drum and bass",
+   100
+  ],
+  [
+   "electronic",
+   75
+  ],
+  [
+   "dubstep",
+   50
+  ],
+  [
+   "pop",
+   25
+  ],
+  [
+   "jungle",
+   25
+  ],
+  [
+   "dance",
+   25
+  ],
+  [
+   "electronica",
+   25
+  ],
+  [
+   "neurofunk",
+   25
   ]
  ],
  "Teen Suicide": [
