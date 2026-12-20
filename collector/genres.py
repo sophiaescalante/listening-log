@@ -72,7 +72,8 @@ def fetch_raw(name):
     except requests.RequestException as e:
         print(f"Last.fm tag lookup failed for {name!r}: {e}")
         return None
-    time.sleep(0.25)  # stay polite with Last.fm's rate limits
+    finally:
+        time.sleep(0.25)  # stay polite with Last.fm's rate limits, even after errors
     try:
         data = r.json()
     except ValueError:
@@ -102,7 +103,7 @@ def norm_name(text):
 
 def musicbrainz_tags(artist):
     """Community genre tags from MusicBrainz (free, no key). Same shape as Last.fm:
-    [[tag, score 0-100], ...]; [] = artist found but untagged / not found; None = couldn't ask."""
+    [[tag, score 0-100], ...]; [] = not found / untagged; None = couldn't ask (retry later)."""
     global _mb_used
     if _mb_used >= MB_MAX_PER_RUN:
         return None
@@ -111,26 +112,32 @@ def musicbrainz_tags(artist):
     try:
         r = requests.get(MB_URL, params={"query": f'artist:"{safe}"', "fmt": "json", "limit": 5},
                          headers=MB_HEADERS, timeout=15)
-        time.sleep(1.1)
+        if r.status_code == 503:  # "slow down": stop asking for the rest of this run
+            print("MusicBrainz says slow down; remaining lookups wait for the next run.")
+            _mb_used = MB_MAX_PER_RUN
+            return None
         if r.status_code != 200:
             print(f"MusicBrainz lookup failed for {artist!r}: HTTP {r.status_code}")
             return None
-        found = r.json().get("artists", [])
-    except (requests.RequestException, ValueError) as e:
+        found = r.json().get("artists")
+    except (requests.RequestException, ValueError, AttributeError) as e:
         print(f"MusicBrainz lookup failed for {artist!r}: {e}")
+        return None
+    finally:
+        time.sleep(1.1)  # MusicBrainz allows about 1 request per second
+    if not isinstance(found, list):
         return None
     want = norm_name(artist)
     for a in found:
-        if a.get("score", 0) < 90 or norm_name(a.get("name")) != want:
+        if not isinstance(a, dict) or a.get("score", 0) < 90 or norm_name(a.get("name")) != want:
             continue
-        tags = [t for t in a.get("tags", []) if t.get("count", 0) > 0]
+        tags = [t for t in a.get("tags") or [] if isinstance(t, dict) and t.get("count", 0) > 0 and t.get("name")]
         if not tags:
             continue  # maybe a same-name artist further down has tags
         top = max(t["count"] for t in tags)
         tags.sort(key=lambda t: -t["count"])
-        # scale to 0-100 like Last.fm, with a floor so a lone tag still counts
-        return [[t["name"].lower(), max(MIN_TAG_COUNT, round(100 * t["count"] / top))]
-                for t in tags[:8]]
+        # scale to 0-100 like Last.fm (weak tags stay weak, so MIN_TAG_COUNT filters them)
+        return [[t["name"].lower(), round(100 * t["count"] / top)] for t in tags[:8]]
     return []
 
 
@@ -176,20 +183,29 @@ def with_fallbacks(artist, raw):
 
     Returns (tags, save_it). When Last.fm has nothing, tries MusicBrainz, then Spotify.
     """
-    if raw:
+    if raw and split_tags(artist, raw)[0]:
         return raw, True
     answers = [raw]
+    origins_only = raw or None         # tags that were only places/noise, kept for origins
     for source in (musicbrainz_tags, spotify_tags):
         got = source(artist)
-        if got:
+        if got and split_tags(artist, got)[0]:
             return got, True
+        if got:
+            origins_only = origins_only or got
+            got = []                   # answered, but nothing usable as a genre
         answers.append(got)
-    if all(x == [] for x in answers):
-        return [NO_GENRES], True       # every source answered: no genres
+    if all(x == [] or (x and not split_tags(artist, x)[0]) for x in answers):
+        return (origins_only or [NO_GENRES]), True  # every source answered: no genres
     return [], False                   # something couldn't be asked: retry next run
 
 
+_this_run = {}  # failed lookups this run, so get_genres + get_origins don't ask twice
+
+
 def get_raw_tags(artist):
+    if artist in _this_run:
+        return _this_run[artist]
     cache = load_cache()
     cached = cache.get(artist)
     if cached is not None and cached not in RETRY_MARKERS:
@@ -207,6 +223,8 @@ def get_raw_tags(artist):
     if save:
         cache[artist] = tags
         save_cache()
+    else:
+        _this_run[artist] = tags
     return tags
 
 
