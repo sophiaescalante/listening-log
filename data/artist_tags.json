@@ -422,6 +422,12 @@
    3
   ]
  ],
+ "AYCH": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "AYYBO": [
   [
    "house",
@@ -488,6 +494,12 @@
   [
    "usa",
    1
+  ]
+ ],
+ "Adam Ten": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Addison Rae": [
@@ -1980,6 +1992,40 @@
   [
    "hip house",
    1
+  ]
+ ],
+ "BARELY ALIVE": [
+  [
+   "dubstep",
+   100
+  ],
+  [
+   "electronic",
+   50
+  ],
+  [
+   "edm",
+   33
+  ],
+  [
+   "brostep",
+   33
+  ],
+  [
+   "complextro",
+   33
+  ],
+  [
+   "electro house",
+   20
+  ],
+  [
+   "trap",
+   20
+  ],
+  [
+   "riddim dubstep",
+   20
   ]
  ],
  "BASSTON": [],
@@ -4281,6 +4327,16 @@
   [
    "blues rock",
    1
+  ]
+ ],
+ "Calcium": [
+  [
+   "electronic",
+   100
+  ],
+  [
+   "dubstep",
+   100
   ]
  ],
  "Call Me Karizma": [
@@ -7184,6 +7240,12 @@
   [
    "dance",
    1
+  ]
+ ],
+ "Dennis Cruz": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Deorro": [
@@ -13764,6 +13826,12 @@
    2
   ]
  ],
+ "Joshwa": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Jowell & Randy": [
   [
    "reggaeton",
@@ -15446,6 +15514,16 @@
   [
    "christian",
    66
+  ]
+ ],
+ "Kompany": [
+  [
+   "dubstep",
+   100
+  ],
+  [
+   "electronic",
+   50
   ]
  ],
  "Kordhell": [
@@ -18263,6 +18341,12 @@
   [
    "funky house",
    1
+  ]
+ ],
+ "Mary Droppinz": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Masego": [
@@ -23335,6 +23419,12 @@
    66
   ]
  ],
+ "SIPPY": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "SVDDEN DEATH": [
   [
    "dubstep",
@@ -24943,6 +25033,40 @@
    10
   ]
  ],
+ "Spiller": [
+  [
+   "house",
+   100
+  ],
+  [
+   "italian",
+   50
+  ],
+  [
+   "deep house",
+   50
+  ],
+  [
+   "disco",
+   50
+  ],
+  [
+   "european",
+   50
+  ],
+  [
+   "edm",
+   50
+  ],
+  [
+   "rock and indie",
+   50
+  ],
+  [
+   "italo disco",
+   50
+  ]
+ ],
  "Spooky Mansion": [
   [
    "(no genres found)",
@@ -25729,6 +25853,12 @@
   [
    "dream pop",
    1
+  ]
+ ],
+ "TVBOO": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "TWINSICK": [
