@@ -2261,6 +2261,24 @@
    33
   ]
  ],
+ "Baby Bash": [
+  [
+   "pop rap",
+   100
+  ],
+  [
+   "contemporary r&b",
+   100
+  ],
+  [
+   "west coast hip hop",
+   50
+  ],
+  [
+   "hip hop",
+   50
+  ]
+ ],
  "Baby Keem": [
   [
    "rap",
@@ -11104,6 +11122,40 @@
    2
   ]
  ],
+ "George Michael": [
+  [
+   "pop",
+   100
+  ],
+  [
+   "soul",
+   33
+  ],
+  [
+   "blue-eyed soul",
+   33
+  ],
+  [
+   "pop rock",
+   22
+  ],
+  [
+   "pop soul",
+   22
+  ],
+  [
+   "r&b",
+   22
+  ],
+  [
+   "jazz",
+   20
+  ],
+  [
+   "dance",
+   20
+  ]
+ ],
  "George Reid": [
   [
    "(no genres found)",
@@ -15325,6 +15377,20 @@
   [
    "(no genres found)",
    0
+  ]
+ ],
+ "Kiiara": [
+  [
+   "r&b",
+   100
+  ],
+  [
+   "alternative r&b",
+   100
+  ],
+  [
+   "glitch pop",
+   100
   ]
  ],
  "Kill The Noise": [
