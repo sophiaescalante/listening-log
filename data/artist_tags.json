@@ -280,6 +280,12 @@
    1
   ]
  ],
+ "AHEE": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "AKRUX": [
   [
    "(no genres found)",
@@ -11096,6 +11102,12 @@
   [
    "houston",
    2
+  ]
+ ],
+ "George Reid": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Ghastly": [
@@ -22605,6 +22617,36 @@
    1
   ]
  ],
+ "Ravyn Lenae": [
+  [
+   "pop",
+   100
+  ],
+  [
+   "neo soul",
+   67
+  ],
+  [
+   "r&b",
+   67
+  ],
+  [
+   "contemporary r&b",
+   67
+  ],
+  [
+   "alternative r&b",
+   67
+  ],
+  [
+   "singer-songwriter",
+   33
+  ],
+  [
+   "2020s",
+   33
+  ]
+ ],
  "Ray Volpe": [
   [
    "dubstep",
@@ -25587,6 +25629,40 @@
   [
    "house",
    7
+  ]
+ ],
+ "Super Future": [
+  [
+   "pop",
+   100
+  ],
+  [
+   "drum and bass",
+   100
+  ],
+  [
+   "dubstep",
+   100
+  ],
+  [
+   "dance",
+   100
+  ],
+  [
+   "electronica",
+   100
+  ],
+  [
+   "breakbeat",
+   100
+  ],
+  [
+   "breaks",
+   100
+  ],
+  [
+   "bass music",
+   100
   ]
  ],
  "Surf Mesa": [
@@ -28885,6 +28961,12 @@
   [
    "space ambient",
    100
+  ]
+ ],
+ "VLCN": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Verzache": [
