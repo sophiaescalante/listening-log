@@ -2041,6 +2041,24 @@
   ]
  ],
  "BASSTON": [],
+ "BAYNK": [
+  [
+   "electronic",
+   100
+  ],
+  [
+   "downtempo",
+   100
+  ],
+  [
+   "electronica",
+   100
+  ],
+  [
+   "synth-pop",
+   100
+  ]
+ ],
  "BELOVED SUN": [
   [
    "spoken word",
@@ -5615,6 +5633,12 @@
    4
   ]
  ],
+ "Collem": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Conrad.": [
   [
    "trap",
@@ -8543,6 +8567,16 @@
    20
   ]
  ],
+ "Easy Star All-Stars": [
+  [
+   "dub",
+   100
+  ],
+  [
+   "reggae",
+   67
+  ]
+ ],
  "Ecchi.mp4": [],
  "Ed Maverick": [
   [
@@ -11408,6 +11442,40 @@
    1
   ]
  ],
+ "Good Times Ahead": [
+  [
+   "electronic",
+   100
+  ],
+  [
+   "house",
+   100
+  ],
+  [
+   "trap",
+   100
+  ],
+  [
+   "trap edm",
+   100
+  ],
+  [
+   "hip hop",
+   50
+  ],
+  [
+   "tech house",
+   50
+  ],
+  [
+   "electro house",
+   50
+  ],
+  [
+   "moombahton",
+   50
+  ]
+ ],
  "GorillaT": [
   [
    "(no genres found)",
@@ -12944,7 +13012,12 @@
    1
   ]
  ],
- "JAMØ": [],
+ "JAMØ": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "JHAYCO": [
   [
    "reggaeton",
@@ -14463,6 +14536,40 @@
   [
    "(no genres found)",
    0
+  ]
+ ],
+ "K.Flay": [
+  [
+   "alternative",
+   100
+  ],
+  [
+   "pop",
+   67
+  ],
+  [
+   "rock",
+   33
+  ],
+  [
+   "alternative rock",
+   33
+  ],
+  [
+   "hip hop",
+   33
+  ],
+  [
+   "indie rock",
+   33
+  ],
+  [
+   "electropop",
+   33
+  ],
+  [
+   "pop rock",
+   33
   ]
  ],
  "KAILA": [
@@ -27955,6 +28062,40 @@
   [
    "scandinavian",
    1
+  ]
+ ],
+ "TheFatRat": [
+  [
+   "electronic",
+   100
+  ],
+  [
+   "dance",
+   67
+  ],
+  [
+   "glitch",
+   67
+  ],
+  [
+   "progressive house",
+   67
+  ],
+  [
+   "electro house",
+   67
+  ],
+  [
+   "edm",
+   67
+  ],
+  [
+   "glitch hop",
+   67
+  ],
+  [
+   "glitch hop edm",
+   67
   ]
  ],
  "Thee Sacred Souls": [
