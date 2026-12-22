@@ -1765,6 +1765,12 @@
    100
   ]
  ],
+ "Arlo": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Artemas": [
   [
    "pop",
@@ -15337,6 +15343,20 @@
    1
   ]
  ],
+ "Kid Bloom": [
+  [
+   "pop",
+   100
+  ],
+  [
+   "indie",
+   100
+  ],
+  [
+   "indie pop",
+   100
+  ]
+ ],
  "Kid Cudi": [
   [
    "hip-hop",
@@ -17861,6 +17881,16 @@
    100
   ]
  ],
+ "Macklemore & Ryan Lewis": [
+  [
+   "hip hop",
+   100
+  ],
+  [
+   "pop rap",
+   20
+  ]
+ ],
  "MadeinTYO": [
   [
    "hip hop",
@@ -19797,6 +19827,12 @@
   [
    "david guetta",
    1
+  ]
+ ],
+ "Naurange": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Neil Young": [
@@ -29403,6 +29439,12 @@
   [
    "united states",
    100
+  ]
+ ],
+ "Weathers": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Welker": [
