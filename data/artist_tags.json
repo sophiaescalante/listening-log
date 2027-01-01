@@ -1649,6 +1649,12 @@
    1
   ]
  ],
+ "Après La Classe": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Arcángel": [
   [
    "flamenco",
@@ -12833,6 +12839,20 @@
    1
   ]
  ],
+ "Home": [
+  [
+   "synthwave",
+   100
+  ],
+  [
+   "electronic",
+   50
+  ],
+  [
+   "chillwave",
+   50
+  ]
+ ],
  "Hoobastank": [
   [
    "alternative rock",
@@ -13271,6 +13291,24 @@
   [
    "edm",
    1
+  ]
+ ],
+ "Isaiah Rashad": [
+  [
+   "hip hop",
+   100
+  ],
+  [
+   "southern hip hop",
+   100
+  ],
+  [
+   "underground hip hop",
+   100
+  ],
+  [
+   "jazz rap",
+   100
   ]
  ],
  "ItsKairosMusic": [
@@ -16506,6 +16544,40 @@
    0
   ]
  ],
+ "LCD Soundsystem": [
+  [
+   "dance-punk",
+   100
+  ],
+  [
+   "electronic",
+   90
+  ],
+  [
+   "alternative dance",
+   40
+  ],
+  [
+   "new wave",
+   30
+  ],
+  [
+   "indie rock",
+   20
+  ],
+  [
+   "post-punk revival",
+   20
+  ],
+  [
+   "pop",
+   20
+  ],
+  [
+   "dance",
+   20
+  ]
+ ],
  "LEMONADE BABY": [
   [
    "dance",
@@ -18194,6 +18266,12 @@
    1
   ]
  ],
+ "Luther": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Lxzt": [],
  "Lyny": [
   [
@@ -18936,6 +19014,32 @@
   [
    "colombian pop",
    1
+  ]
+ ],
+ "Maná": [
+  [
+   "latin",
+   100
+  ],
+  [
+   "rock",
+   50
+  ],
+  [
+   "pop",
+   50
+  ],
+  [
+   "pop rock",
+   50
+  ],
+  [
+   "latin pop",
+   25
+  ],
+  [
+   "latin rock",
+   25
   ]
  ],
  "Maracaibo 15": [
@@ -20083,6 +20187,12 @@
   ]
  ],
  "Moksi": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
+ "Mommy Long Legs": [
   [
    "(no genres found)",
    0
@@ -26816,6 +26926,12 @@
    100
   ]
  ],
+ "Surf Curse": [
+  [
+   "surf rock",
+   100
+  ]
+ ],
  "Surf Mesa": [
   [
    "lo-fi",
@@ -30602,6 +30718,40 @@
   [
    "(no genres found)",
    0
+  ]
+ ],
+ "Weezer": [
+  [
+   "alternative rock",
+   100
+  ],
+  [
+   "power pop",
+   50
+  ],
+  [
+   "rock",
+   44
+  ],
+  [
+   "pop rock",
+   34
+  ],
+  [
+   "geek rock",
+   31
+  ],
+  [
+   "alternative pop",
+   20
+  ],
+  [
+   "mainstream rock",
+   20
+  ],
+  [
+   "indie rock",
+   20
   ]
  ],
  "Welker": [
