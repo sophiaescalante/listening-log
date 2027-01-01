@@ -3206,6 +3206,28 @@
    1
   ]
  ],
+ "Big Wild": [
+  [
+   "electronic",
+   100
+  ],
+  [
+   "hip hop",
+   50
+  ],
+  [
+   "electropop",
+   50
+  ],
+  [
+   "glitch hop",
+   50
+  ],
+  [
+   "instrumental hip hop",
+   50
+  ]
+ ],
  "Bigoblin": [
   [
    "(no genres found)",
@@ -3436,6 +3458,32 @@
   [
    "funk",
    1
+  ]
+ ],
+ "Blackstreet": [
+  [
+   "hip hop",
+   100
+  ],
+  [
+   "contemporary r&b",
+   100
+  ],
+  [
+   "r&b",
+   75
+  ],
+  [
+   "soul",
+   25
+  ],
+  [
+   "new jack swing",
+   25
+  ],
+  [
+   "2008 universal fire victim",
+   25
   ]
  ],
  "Blair Muir": [
@@ -3960,6 +4008,16 @@
   [
    "reggaeton",
    33
+  ]
+ ],
+ "Boza": [
+  [
+   "dancehall",
+   100
+  ],
+  [
+   "reggaeton",
+   100
   ]
  ],
  "Brandon": [
@@ -8974,6 +9032,16 @@
    33
   ]
  ],
+ "Egg": [
+  [
+   "cover",
+   100
+  ],
+  [
+   "covers",
+   100
+  ]
+ ],
  "El Alfa": [
   [
    "dembow",
@@ -13061,6 +13129,20 @@
    1
   ]
  ],
+ "Héctor Lavoe": [
+  [
+   "salsa",
+   100
+  ],
+  [
+   "latin",
+   100
+  ],
+  [
+   "bolero",
+   50
+  ]
+ ],
  "ILLENIUM": [
   [
    "melodic dubstep",
@@ -13825,6 +13907,20 @@
   ],
   [
    "alternative r&b",
+   100
+  ]
+ ],
+ "Jarabe De Palo": [
+  [
+   "rock",
+   100
+  ],
+  [
+   "pop rock",
+   100
+  ],
+  [
+   "latin rock",
    100
   ]
  ],
@@ -15471,6 +15567,36 @@
   [
    "electronic",
    1
+  ]
+ ],
+ "Kardinal Offishall": [
+  [
+   "hip hop",
+   100
+  ],
+  [
+   "pop rap",
+   40
+  ],
+  [
+   "electronic",
+   20
+  ],
+  [
+   "turntablism",
+   20
+  ],
+  [
+   "dancehall",
+   20
+  ],
+  [
+   "east coast hip hop",
+   20
+  ],
+  [
+   "canadian hip hop",
+   20
   ]
  ],
  "Karma": [
@@ -18806,6 +18932,12 @@
    50
   ]
  ],
+ "Mae Muller": [
+  [
+   "eurovision 2023 artists",
+   100
+  ]
+ ],
  "Major Lazer": [
   [
    "electronic",
@@ -18930,6 +19062,12 @@
   [
    "male vocalists",
    1
+  ]
+ ],
+ "Manil": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Manu Chao": [
@@ -19086,6 +19224,12 @@
   [
    "(no genres found)",
    0
+  ]
+ ],
+ "Marian Hill": [
+  [
+   "electropop",
+   100
   ]
  ],
  "Maribou State": [
@@ -19986,6 +20130,28 @@
    1
   ]
  ],
+ "Mike Sherm": [
+  [
+   "hip hop",
+   100
+  ],
+  [
+   "slimmy b",
+   100
+  ],
+  [
+   "kt foreign",
+   100
+  ],
+  [
+   "salsalino",
+   100
+  ],
+  [
+   "rap",
+   100
+  ]
+ ],
  "Milco": [
   [
    "uk garage",
@@ -20478,6 +20644,40 @@
   [
    "usa",
    1
+  ]
+ ],
+ "Mumford & Sons": [
+  [
+   "folk pop",
+   100
+  ],
+  [
+   "rock",
+   67
+  ],
+  [
+   "indie folk",
+   67
+  ],
+  [
+   "alternative rock",
+   33
+  ],
+  [
+   "folk rock",
+   33
+  ],
+  [
+   "americana",
+   33
+  ],
+  [
+   "alt-country",
+   33
+  ],
+  [
+   "pop rock",
+   33
   ]
  ],
  "Myke Towers": [
@@ -21853,6 +22053,12 @@
    0
   ]
  ],
+ "Oscar Maydon": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Oscar Welsh": [
   [
    "bhdfactory",
@@ -22488,6 +22694,16 @@
   [
    "american",
    1
+  ]
+ ],
+ "Peso Pluma": [
+  [
+   "regional mexicano",
+   100
+  ],
+  [
+   "corrido tumbado",
+   100
   ]
  ],
  "Peter Bjorn and John": [
@@ -31536,6 +31752,12 @@
    1
   ]
  ],
+ "Yoke Lore": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Young Cister": [
   [
    "latin",
@@ -32865,6 +33087,20 @@
   [
    "pop",
    1
+  ]
+ ],
+ "spill tab": [
+  [
+   "indie pop",
+   100
+  ],
+  [
+   "alternative pop",
+   100
+  ],
+  [
+   "bedroom pop",
+   100
   ]
  ],
  "surfside": [],
