@@ -508,6 +508,40 @@
    1
   ]
  ],
+ "Absofacto": [
+  [
+   "experimental",
+   100
+  ],
+  [
+   "indie rock",
+   50
+  ],
+  [
+   "indie pop",
+   50
+  ],
+  [
+   "alternative pop",
+   50
+  ],
+  [
+   "trip hop",
+   50
+  ],
+  [
+   "2010s",
+   50
+  ],
+  [
+   "art pop",
+   50
+  ],
+  [
+   "synth funk",
+   50
+  ]
+ ],
  "Adam Ten": [
   [
    "(no genres found)",
@@ -2002,6 +2036,12 @@
   [
    "dj",
    1
+  ]
+ ],
+ "Axwell /\\ Ingrosso": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Ayesha Erotica": [
@@ -5909,6 +5949,40 @@
    0
   ]
  ],
+ "Conan Gray": [
+  [
+   "pop",
+   100
+  ],
+  [
+   "ballad",
+   75
+  ],
+  [
+   "queer",
+   75
+  ],
+  [
+   "indie pop",
+   50
+  ],
+  [
+   "pop rock",
+   50
+  ],
+  [
+   "alternative pop",
+   50
+  ],
+  [
+   "singer-songwriter",
+   25
+  ],
+  [
+   "synth-pop",
+   25
+  ]
+ ],
  "Conducta": [
   [
    "uk",
@@ -6634,6 +6708,12 @@
   [
    "pop",
    1
+  ]
+ ],
+ "DJ Taj": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "DLG.": [
@@ -8071,6 +8151,16 @@
   [
    "belgian",
    1
+  ]
+ ],
+ "Dodo": [
+  [
+   "reggae",
+   100
+  ],
+  [
+   "switzerland",
+   100
   ]
  ],
  "Doechii": [
@@ -9874,6 +9964,40 @@
    1
   ]
  ],
+ "Estelle": [
+  [
+   "contemporary r&b",
+   100
+  ],
+  [
+   "dance-pop",
+   67
+  ],
+  [
+   "r&b",
+   67
+  ],
+  [
+   "hip hop",
+   33
+  ],
+  [
+   "neo-soul",
+   33
+  ],
+  [
+   "hip hop soul",
+   33
+  ],
+  [
+   "funktronica",
+   33
+  ],
+  [
+   "pop soul",
+   33
+  ]
+ ],
  "Ethan Fields": [
   [
    "american",
@@ -10952,6 +11076,40 @@
   [
    "(no genres found)",
    0
+  ]
+ ],
+ "Foster The People": [
+  [
+   "pop",
+   100
+  ],
+  [
+   "indie pop",
+   100
+  ],
+  [
+   "rock",
+   33
+  ],
+  [
+   "electronic",
+   33
+  ],
+  [
+   "alternative rock",
+   33
+  ],
+  [
+   "indie rock",
+   33
+  ],
+  [
+   "indie",
+   33
+  ],
+  [
+   "alternative",
+   33
   ]
  ],
  "Franc Moody": [
@@ -12437,6 +12595,12 @@
   [
    "el guaynabichy",
    8
+  ]
+ ],
+ "HARBOUR": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "HARDSTYLE CVNT": [
@@ -20868,6 +21032,16 @@
    66
   ]
  ],
+ "Naarly": [
+  [
+   "edm",
+   100
+  ],
+  [
+   "afro house",
+   100
+  ]
+ ],
  "Nash Rly": [
   [
    "(no genres found)",
@@ -25842,6 +26016,12 @@
    0
   ]
  ],
+ "SiR": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Sidepiece": [
   [
    "house",
@@ -26640,6 +26820,12 @@
    1
   ]
  ],
+ "Stefy De Cicco": [
+  [
+   "(no genres found)",
+   0
+  ]
+ ],
  "Stephen Sanchez": [
   [
    "folk",
@@ -27230,6 +27416,12 @@
   [
    "death metal",
    1
+  ]
+ ],
+ "Surfistas Del Sistema": [
+  [
+   "(no genres found)",
+   0
   ]
  ],
  "Surfside": [
@@ -27980,6 +28172,40 @@
   [
    "witch house",
    1
+  ]
+ ],
+ "The 1975": [
+  [
+   "indie rock",
+   100
+  ],
+  [
+   "pop rock",
+   75
+  ],
+  [
+   "art pop",
+   50
+  ],
+  [
+   "new wave",
+   38
+  ],
+  [
+   "synthpop",
+   25
+  ],
+  [
+   "alternative rock",
+   25
+  ],
+  [
+   "indie pop",
+   25
+  ],
+  [
+   "ambient pop",
+   25
   ]
  ],
  "The All-American Rejects": [
